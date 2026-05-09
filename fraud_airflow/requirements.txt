@@ -1,0 +1,5 @@
+mlflow>=3.5.0
+scikit-learn==1.7.1
+pandas
+psycopg2-binary
+requests
