@@ -8,12 +8,13 @@ import psycopg2
 from psycopg2.extras import execute_values
 import os
 
+from airflow.models import Variable
 # ── Config ────────────────────────────────────────────────────────────────────
 API_URL        = "https://sdacelo-real-time-fraud-detection.hf.space/current-transactions"
 MLFLOW_URI     = "https://sheyko-mlflow-server-ft34.hf.space/"
 MODEL_NAME     = "fraud_proj"
 MLFLOW_RUN_URI = f"models:/{MODEL_NAME}@challenger"
-NEON_CONN      = "postgresql://neondb_owner:npg_UA5vM0eJtpyG@ep-snowy-truth-aq6ke15o-pooler.c-8.us-east-1.aws.neon.tech/neondb?sslmode=require&channel_binding=require"
+NEON_CONN = Variable.get("NEON_CONN")
 
 default_args = {
     "owner": "airflow",
