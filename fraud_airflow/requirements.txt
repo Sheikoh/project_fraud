@@ -3,3 +3,5 @@ scikit-learn==1.7.1
 pandas
 psycopg2-binary
 requests
+great-expectations
+apache-airflow-providers-fab
