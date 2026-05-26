@@ -1,5 +1,7 @@
 # Project Fraud detection
 
+github link: https://github.com/Sheikoh/project_fraud.git
+
 In this project, the objective is to create two pipelines:
 - One training pipeline to train a ML model
 - One serving pipeline to use it live
